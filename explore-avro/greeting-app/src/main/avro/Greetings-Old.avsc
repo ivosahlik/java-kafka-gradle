@@ -1,0 +1,11 @@
+{
+  "name": "GreetingOld",
+  "namespace": "cz.ivosahlik",
+  "type": "record",
+  "fields": [
+    {
+      "name": "greeting",
+      "type": "string"
+    }
+  ]
+}
